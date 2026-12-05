@@ -96,6 +96,7 @@ process_domain() {
         --email "$EMAIL"
         --path "$cert_path"
         --accept-tos
+        --key-type ec384
         "${domain_args[@]}"
     )
 

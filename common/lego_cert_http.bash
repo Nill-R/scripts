@@ -29,6 +29,7 @@ done
 "$LEGO" \
   --path="$LE_PATH" \
   --email="$EMAIL" \
+  --key-type=ec384 \
   --http \
   --http.webroot="$WEBROOT" \
   "${args[@]}" \
